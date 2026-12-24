@@ -81,6 +81,13 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+## 🖥️ Application Screenshots
+
+### Expense Dashboard
+![Expense Dashboard](screenshots/dashboard.png)
+
+### Extracted Invoice Details
+![Invoice Results](screenshots/invoice_results.png)
 
 ## 📊 Application Workflow
 
