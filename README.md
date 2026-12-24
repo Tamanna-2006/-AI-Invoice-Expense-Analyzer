@@ -86,8 +86,7 @@ streamlit run app.py
 ### Expense Dashboard
 ![Expense Dashboard](screenshots/dashboard.png)
 
-### Extracted Invoice Details
-![Invoice Results](screenshots/invoice_results.png)
+
 
 ## 📊 Application Workflow
 
