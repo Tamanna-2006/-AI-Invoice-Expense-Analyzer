@@ -1,4 +1,3 @@
-
 # 📊 AI Invoice & Expense Analyzer
 
 A Python-based web application that extracts invoice information from PDF files and analyzes business expenses through an interactive dashboard.
@@ -39,7 +38,11 @@ AI-Invoice-Expense-Analyzer/
 ├── expense_analyzer.py
 ├── requirements.txt
 ├── README.md
-└── .gitignore
+├── .gitignore
+│
+└── screenshots/
+    ├── dashboard.jpg
+    └── invoice_results.jpg
 ```
 
 ## ⚙️ Installation and Setup
@@ -81,35 +84,5 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
-## 🖥️ Application Screenshots
 
-### Expense Dashboard
-![Expense Dashboard](screenshots/dashboard.png)
-
-### Extracted Invoice Details
-![Invoice Results](screenshots/invoice_results.png)
-
-
-
-## 📊 Application Workflow
-
-1. Upload PDF invoices.
-2. Extract invoice information.
-3. Calculate total expenses.
-4. View invoice-wise expense charts.
-5. Download the expense report.
-
-## 🔮 Future Improvements
-
-- AI-powered invoice understanding.
-- Improved extraction across different invoice formats.
-- Duplicate invoice detection.
-- Expense categorization.
-- Anomaly detection.
-- Multi-currency support.
-
-## 👩‍💻 Author
-
-**Tamanna Ahuja**
-
-[GitHub](https://github.com/Tamanna-2006)
+## 🖥
